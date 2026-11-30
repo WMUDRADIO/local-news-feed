@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:09:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:26:33 GMT</lastBuildDate>
     <item>
-      <description>New Zealand's Alice Robinson won the Killington giant slalom race. Mikaela Shiffrin finished second after leading the first run. Paula Moltzan took third, moving up from seventh place. Over eighteen thousand two hundred fifty fans attended despite tough weather and course conditions.</description>
-      <guid isPermaLink="false">17b42510-1719-4475-9408-8c8db51dbded</guid>
-      <pubDate>Mon, 30 Nov 2026 13:09:20 GMT</pubDate>
+      <description>Burlington Mayor Emma Mulvaney-Stanak is running for a second term. She was the city's first woman and LGBTQ+ mayor, focusing on public safety and housing. Her Democratic challenger says more must be done to address street suffering.</description>
+      <guid isPermaLink="false">5eb24d5f-f3b5-4ec9-a823-bbbefe13d770</guid>
+      <pubDate>Mon, 30 Nov 2026 16:26:33 GMT</pubDate>
+    </item>
+    <item>
+      <description>A family in Middle Granville lost their home and dogs in a fire on Thursday. The American Red Cross is providing support to the family. A fundraiser has been launched to help them recover.</description>
+      <guid isPermaLink="false">1b3888fc-316f-4d59-aa1d-21651ea9d48a</guid>
+      <pubDate>Mon, 30 Nov 2026 16:25:33 GMT</pubDate>
     </item>
     <item>
       <description>Harwood Unified Union School District may close Fayston and Moretown elementary schools to cut three million dollars in spending. The board held a large November meeting and will hold three hearings in December. A vote on the closures is planned for January sixth.</description>
       <guid isPermaLink="false">7184bf0a-6d60-432c-a402-aef2e309ae6a</guid>
-      <pubDate>Mon, 30 Nov 2026 13:08:20 GMT</pubDate>
-    </item>
-    <item>
-      <description>New York is exploring cutting trees to let more sun reach roads and reduce road salt use. Road salt causes environmental harm, and more sunlight could melt ice faster. Officials are asking the public for their opinions on this approach.</description>
-      <guid isPermaLink="false">4d8ae5a1-2b5f-4490-ae05-b3bfd0f47b37</guid>
-      <pubDate>Mon, 30 Nov 2026 13:07:20 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 16:24:33 GMT</pubDate>
     </item>
     <item>
       <description>A man wanted for three murders in Illinois was arrested at the Vermont border in Highgate. He was trying to enter the U.S. from Canada when authorities found a warrant for his arrest. He is now held without bail in Vermont.</description>
       <guid isPermaLink="false">16bd6d67-507a-4d89-b99a-d95e9761a6c3</guid>
-      <pubDate>Mon, 30 Nov 2026 13:06:20 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 16:23:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
