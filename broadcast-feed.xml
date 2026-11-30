@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:05:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:13:32 GMT</lastBuildDate>
     <item>
-      <description>Mikaela Shiffrin leads after Run one of today's Killington World Cup slalom, putting down an error-free opening run from the number one bib.  Run two started at one thirty and official results haven't been reported yet.  Stay tuned.</description>
+      <description>New Zealand's Alice Robinson won the Killington giant slalom race. Mikaela Shiffrin finished second after leading the first run. Paula Moltzan took third, moving up from seventh place. Over eighteen thousand two hundred fifty fans attended despite tough weather and course conditions.</description>
       <guid isPermaLink="false">17b42510-1719-4475-9408-8c8db51dbded</guid>
-      <pubDate>Mon, 30 Nov 2026 01:05:45 GMT</pubDate>
-    </item>
-    <item>
-      <description>The Adirondack Community Foundation is seeking nominations for its twenty twenty-seven Kindling Awards. The awards honor community gathering spaces in the Adirondack Region. Winners receive a one thousand dollar grant and community recognition.</description>
-      <guid isPermaLink="false">418f5084-b21a-4722-8f5b-41a9f744bedb</guid>
-      <pubDate>Mon, 30 Nov 2026 01:04:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:13:32 GMT</pubDate>
     </item>
     <item>
       <description>Colder temperatures and frost have brought more birds to feeders in the Adirondacks. Wildlife like turkeys and bears search under leaves for beech nuts. Snowfall would increase bird visits as they rely on hidden food supplies.</description>
       <guid isPermaLink="false">0657d0f3-af0b-42cf-999d-d3c72c2e496a</guid>
-      <pubDate>Mon, 30 Nov 2026 01:03:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:12:32 GMT</pubDate>
     </item>
     <item>
       <description>New York is exploring cutting trees to let more sun reach roads and reduce road salt use. Road salt causes environmental harm, and more sunlight could melt ice faster. Officials are asking the public for their opinions on this approach.</description>
       <guid isPermaLink="false">4d8ae5a1-2b5f-4490-ae05-b3bfd0f47b37</guid>
-      <pubDate>Mon, 30 Nov 2026 01:02:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 01:11:32 GMT</pubDate>
+    </item>
+    <item>
+      <description>The Adirondack Community Foundation is seeking nominations for its twenty twenty-seven Kindling Awards. The awards honor community gathering spaces in the Adirondack Region. Winners receive a one thousand dollar grant and community recognition.</description>
+      <guid isPermaLink="false">418f5084-b21a-4722-8f5b-41a9f744bedb</guid>
+      <pubDate>Mon, 30 Nov 2026 01:10:32 GMT</pubDate>
     </item>
   </channel>
 </rss>
