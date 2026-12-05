@@ -4,9 +4,9 @@
     <title>Woodchuck Weather Feed</title>
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <item>
-      <description>Here's your Woodchuck Weather. Expect high temperatures this afternoon ranging from fifty-two to fifty-six degrees, with skies mostly cloudy and periods of light rain likely, then temperatures will fall into the low to mid-forties by late day. Tonight, skies turn mostly to partly cloudy with lows dropping sharply to between twenty-four and twenty-six degrees and no additional precipitation expected. Rainfall totals today will generally be light, with most areas receiving less than a quarter of an inch.</description>
-      <guid isPermaLink="false">weather-1796490276205</guid>
-      <pubDate>Sat, 05 Dec 2026 17:04:36 GMT</pubDate>
+      <description>Here's your Woodchuck Weather. High temperatures this afternoon range from fifty-two to fifty-six degrees with mostly cloudy to partly sunny skies and scattered light rain likely, then temperatures fall sharply into the mid-twenties tonight. Skies remain mostly cloudy to partly cloudy overnight, and any rain tapers off early with no additional precipitation expected. Rainfall amounts today stay under a quarter of an inch across the region.</description>
+      <guid isPermaLink="false">weather-1796490427663</guid>
+      <pubDate>Sat, 05 Dec 2026 17:07:07 GMT</pubDate>
     </item>
   </channel>
 </rss>
