@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:25:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:13:16 GMT</lastBuildDate>
     <item>
       <description>After a security breach, Vermont has shut down the Valcour system that stores police reports from nearly every department in the state. The system has been offline for three weeks. Public Safety Commissioner Jennifer Morrison announced the state will transfer years of reports to a temporary system, but did not specify when they will be available again. The contract with CrossWind Technologies, which operated Valcour, recently ended, and a permanent replacement won't arrive until two thousand thirty-one.</description>
-      <guid isPermaLink="false">fb0a679a-73d4-42c2-90be-f7a6f9af2ad6-1796757945559</guid>
-      <pubDate>Tue, 08 Dec 2026 19:25:45 GMT</pubDate>
+      <guid isPermaLink="false">fb0a679a-73d4-42c2-90be-f7a6f9af2ad6-1796778796559</guid>
+      <pubDate>Wed, 09 Dec 2026 01:13:16 GMT</pubDate>
     </item>
     <item>
-      <description>At Killington Ski Resort, the Superstar Six chairlift was struck by a fallen tree during high winds. The chairlift will remain closed throughout the day today. Officials are currently evaluating the damage. Repair plans are underway to restore safe operation.</description>
-      <guid isPermaLink="false">30ab6cd2-83a3-44fa-bcea-6e46987371b4-1796757945559</guid>
-      <pubDate>Tue, 08 Dec 2026 19:24:45 GMT</pubDate>
+      <description>The Slate Valley School Board discovered a state error in calculating students in poverty. This affects their budget outlook for fiscal year twenty twenty-eight. They expect corrected numbers soon and will approve the budget in January.</description>
+      <guid isPermaLink="false">8ef2e257-c5aa-4c92-8bb3-a9e316af36ba-1796778796559</guid>
+      <pubDate>Wed, 09 Dec 2026 01:12:16 GMT</pubDate>
     </item>
     <item>
       <description>Facing an eighteen million dollar budget shortfall, Bennington College plans to cut up to twenty-four full-time faculty positions starting in January. Since twenty twenty-four, the school's enrollment has declined by nearly ten percent. Recent tax documents reveal the college has suffered multi-million dollar losses. President Danielle Egan says these layoffs are essential to prevent closure and keep accreditation, despite faculty union opposition.</description>
-      <guid isPermaLink="false">9a6d9c50-73f7-4a8d-93d4-4ec8dfb931bb-1796757945559</guid>
-      <pubDate>Tue, 08 Dec 2026 19:23:45 GMT</pubDate>
+      <guid isPermaLink="false">9a6d9c50-73f7-4a8d-93d4-4ec8dfb931bb-1796778796559</guid>
+      <pubDate>Wed, 09 Dec 2026 01:11:16 GMT</pubDate>
     </item>
     <item>
       <description>Governor Phil Scott vetoed Vermont's data center bill to address key issues. The bill lacked support from important state agencies. Vermont currently has no data center projects underway, unlike other states.</description>
-      <guid isPermaLink="false">b7939696-a08c-4b61-9a5a-a8da4dc92cd4-1796757945559</guid>
-      <pubDate>Tue, 08 Dec 2026 19:22:45 GMT</pubDate>
+      <guid isPermaLink="false">b7939696-a08c-4b61-9a5a-a8da4dc92cd4-1796778796559</guid>
+      <pubDate>Wed, 09 Dec 2026 01:10:16 GMT</pubDate>
     </item>
   </channel>
 </rss>
