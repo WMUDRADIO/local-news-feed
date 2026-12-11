@@ -4,9 +4,9 @@
     <title>Woodchuck Weather Feed</title>
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <item>
-      <description>Here's your Woodchuck Weather. High temperatures this afternoon range from forty to forty-four degrees with partly sunny to mostly cloudy skies, and there is only a slight chance of precipitation, including a brief chance of snow showers in the Champlain Valley. Tonight, skies turn mostly cloudy across the region with lows dropping to between twenty-seven and thirty degrees, and only isolated areas may see a slight chance of precipitation. Overall, expect dry conditions to continue for most of the area through tonight.</description>
-      <guid isPermaLink="false">weather-1797001290677</guid>
-      <pubDate>Fri, 11 Dec 2026 15:01:30 GMT</pubDate>
+      <description>Here's your Woodchuck Weather. Tonight, expect mostly cloudy skies with low temperatures ranging from the lower twenties to around thirty degrees and just a slight chance of a passing snow shower in some areas. Tomorrow brings a mix of mostly cloudy to partly cloudy conditions with high temperatures between the upper thirties and mid-forties and no significant precipitation expected. Tomorrow night remains mostly clear to partly cloudy with lows in the lower to mid-twenties and dry weather continuing across the region.</description>
+      <guid isPermaLink="false">weather-1797019270368</guid>
+      <pubDate>Fri, 11 Dec 2026 20:01:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
