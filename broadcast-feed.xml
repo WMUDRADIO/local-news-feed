@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:08:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:18:24 GMT</lastBuildDate>
     <item>
       <description>Governor Phil Scott named three new leaders in state government. Among them are a former advisor to Governor Howard Dean and a former staffer for Senator Patrick Leahy.</description>
-      <guid isPermaLink="false">cc7c2770-4c69-4f4b-b3ce-cd8312cfe61e-1796980114653</guid>
-      <pubDate>Fri, 11 Dec 2026 09:08:34 GMT</pubDate>
-    </item>
-    <item>
-      <description>Vermont Route one hundred was temporarily closed last night near Mansfield Dairy due to a hazmat incident and crashes. Emergency crews responded to the scene. The road has since reopened.</description>
-      <guid isPermaLink="false">4c774911-c76a-4956-8fd0-dd700665d901-1796980114653</guid>
-      <pubDate>Fri, 11 Dec 2026 09:07:34 GMT</pubDate>
+      <guid isPermaLink="false">cc7c2770-4c69-4f4b-b3ce-cd8312cfe61e-1796980704297</guid>
+      <pubDate>Fri, 11 Dec 2026 09:18:24 GMT</pubDate>
     </item>
     <item>
       <description>Peter Franzoni, an alderman in Rutland, has declared his candidacy for mayor. He expressed concerns about the current administration's approach to housing and commercial growth. Mayor Tom Donahue has confirmed he will run for another term. Donahue anticipates a competitive election with at least two candidates.</description>
-      <guid isPermaLink="false">e49a07ff-5167-481e-a048-67fa4449d5c8-1796980114653</guid>
-      <pubDate>Fri, 11 Dec 2026 09:06:34 GMT</pubDate>
+      <guid isPermaLink="false">e49a07ff-5167-481e-a048-67fa4449d5c8-1796980704297</guid>
+      <pubDate>Fri, 11 Dec 2026 09:17:24 GMT</pubDate>
+    </item>
+    <item>
+      <description>Vermont Route one hundred was temporarily closed last night near Mansfield Dairy due to a hazmat incident and crashes. Emergency crews responded to the scene. The road has since reopened.</description>
+      <guid isPermaLink="false">4c774911-c76a-4956-8fd0-dd700665d901-1796980704297</guid>
+      <pubDate>Fri, 11 Dec 2026 09:16:24 GMT</pubDate>
     </item>
     <item>
       <description>The Bennington Rutland Supervisory Union is exploring an alternative education program at the closed Currier Memorial School in Danby. The school shut down in 20-25 after sixty years. If no use is found, the building may be offered to the town for one dollar.</description>
-      <guid isPermaLink="false">15962a23-111a-4fc5-97a4-883e11fd5b0d-1796980114653</guid>
-      <pubDate>Fri, 11 Dec 2026 09:05:34 GMT</pubDate>
+      <guid isPermaLink="false">15962a23-111a-4fc5-97a4-883e11fd5b0d-1796980704297</guid>
+      <pubDate>Fri, 11 Dec 2026 09:15:24 GMT</pubDate>
     </item>
   </channel>
 </rss>
