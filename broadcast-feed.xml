@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:01:06 GMT</lastBuildDate>
-    <item>
-      <description>The Select Board in Rutland Town has postponed the vote on police salary raises until December fifteenth. The plan would boost the police budget by forty-six percent and include a new officer for the Walmart Supercenter area. Raises would be based on experience and certification for the chief and officers. Board members voiced concerns about the budget's effect on taxpayers and the use of a union-style pay scale in a non-union department.</description>
-      <guid isPermaLink="false">c55a691f-5cf4-4121-8d1f-54e32c9069fc-1797084066204</guid>
-      <pubDate>Sat, 12 Dec 2026 14:01:06 GMT</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 21:23:49 GMT</lastBuildDate>
     <item>
       <description>Monday brings a storm with strong winds and rain to Vermont and the North Country. Gusts may reach fifty miles per hour, especially near the Canadian border and west of the Green Mountains, leading to possible scattered power outages. Rainfall will range from half an inch to an inch, with some spots seeing as much as two inches. Flooding is not anticipated at this time.</description>
-      <guid isPermaLink="false">76a2bb68-7213-4dcd-b4df-d8a4c968e110-1797084066204</guid>
-      <pubDate>Sat, 12 Dec 2026 14:00:06 GMT</pubDate>
+      <guid isPermaLink="false">76a2bb68-7213-4dcd-b4df-d8a4c968e110-1797110629737</guid>
+      <pubDate>Sat, 12 Dec 2026 21:23:49 GMT</pubDate>
     </item>
     <item>
-      <description>Downtown Rutland is holding its annual Holiday Stroll today. The event includes shopping discounts, live music, and family activities. Santa will also make a special appearance throughout the day.</description>
-      <guid isPermaLink="false">bd510182-f1c2-41dd-9f03-cbeeb66d0d98-1797084066204</guid>
-      <pubDate>Sat, 12 Dec 2026 13:59:06 GMT</pubDate>
+      <description>Montpelier Police arrested forty-six-year-old Sadid Muhammad for strangling a fellow shelter resident. The assault occurred after a dispute over stolen belongings at the Good Samaritan Haven. Muhammad was arraigned and held without bail.</description>
+      <guid isPermaLink="false">df6186d5-e9ef-4ba1-9a8a-bfd9c81b4044-1797110629737</guid>
+      <pubDate>Sat, 12 Dec 2026 21:22:49 GMT</pubDate>
     </item>
     <item>
-      <description>Vermont Christmas tree farmers are adapting to changing weather by planting hybrid trees and improving drainage. They face challenges like droughts and flooding that affect tree growth. Research is underway to find fir species more resistant to these conditions.</description>
-      <guid isPermaLink="false">86f1cb88-fa7d-4d45-8663-9c3f0cf6283a-1797084066204</guid>
-      <pubDate>Sat, 12 Dec 2026 13:58:06 GMT</pubDate>
+      <description>Moriah Shock prison closed in March 20-22 and is being decommissioned. The state spent over five hundred thirty-five thousand dollars last year to maintain it, mostly on security guards. Contracts worth more than two million four hundred thousand dollars are underway to decommission the facility by January 20-26.</description>
+      <guid isPermaLink="false">07d1b535-8e1e-4bb1-9e1c-1b33dccbe11f-1797110629737</guid>
+      <pubDate>Sat, 12 Dec 2026 21:21:49 GMT</pubDate>
+    </item>
+    <item>
+      <description>Rutland has released resources to help residents understand their rights when encountering ICE officers. The city advises memorizing important phone numbers and seeking legal support if detained. Community members can contact Migrant Justice for emergency assistance.</description>
+      <guid isPermaLink="false">4e7690b3-a683-468a-b3d0-eb2cff6efce3-1797110629737</guid>
+      <pubDate>Sat, 12 Dec 2026 21:20:49 GMT</pubDate>
     </item>
   </channel>
 </rss>
