@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:10:19 GMT</lastBuildDate>
-    <item>
-      <description>A storm moving through Vermont and New York will bring south winds gusting up to forty-five miles per hour overnight through Tuesday afternoon. Temperatures will rise into the fifties and low sixties by Tuesday afternoon. By Wednesday morning, temperatures will drop sharply, creating black ice risks. Localized power outages are possible, especially at higher elevations and areas prone to flickering power.</description>
-      <guid isPermaLink="false">2b0b94bb-c9fc-47d6-9bdf-f9d190fd8dd3-1797286219867</guid>
-      <pubDate>Mon, 14 Dec 2026 22:10:19 GMT</pubDate>
-    </item>
-    <item>
-      <description>Rutland Town Fire Chief Chris Clark fell through a roof while inspecting fire damage last week. The fire started in the chimney and caused extensive damage to the home. Clark was treated at two hospitals and is now recovering at home.</description>
-      <guid isPermaLink="false">c6c7d20b-dfb1-498a-b530-a5396c6e6126-1797286219867</guid>
-      <pubDate>Mon, 14 Dec 2026 22:09:19 GMT</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 10:30:39 GMT</lastBuildDate>
     <item>
       <description>The University of Vermont faces a thirteen million dollar tuition revenue shortfall next year. Staff layoffs are expected despite efforts to encourage voluntary retirements and buyouts. Faculty contracts are being cut without buyout offers, sparking protests on campus.</description>
-      <guid isPermaLink="false">cb178f42-d653-4d08-8188-4113a649b23d-1797286219867</guid>
-      <pubDate>Mon, 14 Dec 2026 22:08:19 GMT</pubDate>
+      <guid isPermaLink="false">cb178f42-d653-4d08-8188-4113a649b23d-1797330639490</guid>
+      <pubDate>Tue, 15 Dec 2026 10:30:39 GMT</pubDate>
     </item>
     <item>
-      <description>Okemo Mountain Resort has awarded grants to local organizations supporting food access, education, and recovery programs. Recipients include groups in Ludlow, Chester-Andover, Springfield, and Cavendish. The grants come through Okemo's Epic Promise community initiative.</description>
-      <guid isPermaLink="false">75b3876d-5ceb-4a58-8cef-b8c356cdbcfb-1797286219867</guid>
-      <pubDate>Mon, 14 Dec 2026 22:07:19 GMT</pubDate>
+      <description>The Green Mountain Care Board formed a Medical Education Funding Working Group to review UVM medical education funding. The group will develop future funding proposals. Their first public meeting is set for December seventeenth at nine a.m.</description>
+      <guid isPermaLink="false">511fe46f-a3f9-4d59-b361-f13e2a170825-1797330639490</guid>
+      <pubDate>Tue, 15 Dec 2026 10:29:39 GMT</pubDate>
+    </item>
+    <item>
+      <description>A federal judge ordered the Trump administration to remove immigration enforcement conditions from FEMA grants. The ruling affects twenty-five states, including Vermont. FEMA must send new grant letters without these conditions within seven days.</description>
+      <guid isPermaLink="false">14f4f63c-89fb-4ed7-aa8b-6c1bcf6d085b-1797330639490</guid>
+      <pubDate>Tue, 15 Dec 2026 10:28:39 GMT</pubDate>
+    </item>
+    <item>
+      <description>A man was arrested in Barnet for attempted murder and other charges after a fight on Monday. Thirty-five-year-old Shawn Bourn faces multiple counts but no one was injured. He is being held without bail ahead of his court appearance.</description>
+      <guid isPermaLink="false">477e7f81-be7e-4f40-a997-36d2f32188c5-1797330639490</guid>
+      <pubDate>Tue, 15 Dec 2026 10:27:39 GMT</pubDate>
     </item>
   </channel>
 </rss>
