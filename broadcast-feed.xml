@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:56:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:45:58 GMT</lastBuildDate>
     <item>
-      <description>Mikaela Shiffrin and Killington Resort raised over forty thousand dollars for youth skiing programs. The funds support the Share Winter Foundation's efforts to remove barriers for young skiers and snowboarders. Shiffrin and Killington each matched ten thousand dollars in donations.</description>
-      <guid isPermaLink="false">a8785cfd-3b84-4692-9a33-2c10eab714af-1797450968185</guid>
-      <pubDate>Wed, 16 Dec 2026 19:56:08 GMT</pubDate>
+      <description>Heavy snow and dropping temperatures will make travel hazardous tonight across Vermont and the North Country. Up to ten inches of snow is possible on higher summits, with gusty winds causing scattered power outages. Snow will end by midnight with colder temperatures overnight.</description>
+      <guid isPermaLink="false">7e9d1c91-eba6-4473-8d17-120e4da48292-1797453958448</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:58 GMT</pubDate>
     </item>
     <item>
-      <description>The Killington Select Board agreed to state-imposed financial controls on its tax increment financing district because of ongoing compliance problems. Beginning with fiscal year twenty-seven, the state treasurer will keep all education property tax increments from the district. The town must get state approval for TIF debt payments and infrastructure projects. Killington is creating policies and hiring staff to meet these rules and plans to restart paused infrastructure work after securing permits and financing.</description>
-      <guid isPermaLink="false">d802251a-57bb-46e9-9ab2-6fb1a4186a9a-1797450968185</guid>
-      <pubDate>Wed, 16 Dec 2026 19:55:08 GMT</pubDate>
+      <description>Snow has closed Route nine in Bennington and Route four in Killington this afternoon. Both lanes are blocked near key areas in each town. Drivers should expect delays or find other routes.</description>
+      <guid isPermaLink="false">36dd5908-c08f-4f96-8ebb-64700dbd1bcd-1797453958448</guid>
+      <pubDate>Wed, 16 Dec 2026 20:44:58 GMT</pubDate>
+    </item>
+    <item>
+      <description>A cyber breach at Abbott exposed data of nearly twenty-eight thousand Vermonters. Information compromised includes Social Security numbers and health records. Officials are addressing the incident's impact.</description>
+      <guid isPermaLink="false">c73eff80-a8b6-4434-83d5-85077f979423-1797453958448</guid>
+      <pubDate>Wed, 16 Dec 2026 20:43:58 GMT</pubDate>
     </item>
     <item>
       <description>A tractor-trailer overturned early Wednesday on Route Twenty-Two A in Orwell. The driver was uninjured. The road was reduced to one lane for recovery work while the cause is investigated.</description>
-      <guid isPermaLink="false">ca4d2a0d-fe2b-417e-825c-ba43af76c6ad-1797450968185</guid>
-      <pubDate>Wed, 16 Dec 2026 19:54:08 GMT</pubDate>
-    </item>
-    <item>
-      <description>New York has over fifteen hundred bridges rated poor and nearly ten thousand rated fair. The state needs more than seventy billion dollars to fix its bridges. New York ranks worst in the nation for poor bridge deck conditions.</description>
-      <guid isPermaLink="false">629377a4-8417-4587-86d9-628198b0aced-1797450968185</guid>
-      <pubDate>Wed, 16 Dec 2026 19:53:08 GMT</pubDate>
+      <guid isPermaLink="false">ca4d2a0d-fe2b-417e-825c-ba43af76c6ad-1797453958448</guid>
+      <pubDate>Wed, 16 Dec 2026 20:42:58 GMT</pubDate>
     </item>
   </channel>
 </rss>
