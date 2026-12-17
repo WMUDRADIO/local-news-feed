@@ -5,26 +5,26 @@
     <link>https://github.com/WMUDRADIO/local-news-feed</link>
     <description>Approved local stories in broadcast order</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:08:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:12:35 GMT</lastBuildDate>
     <item>
-      <description>Vermont is abandoning its eighty million dollar plan to unify state IT systems into one platform. The project started in 20-22 but was paused since April due to staffing and funding issues. The announcement came Thursday from Secretary Sarah Clark and Agency Secretary Andrea DeLaBruere.</description>
-      <guid isPermaLink="false">6e55ca34-902d-41b1-bbbc-7bc4a9f91241-1797541692479</guid>
-      <pubDate>Thu, 17 Dec 2026 21:08:12 GMT</pubDate>
+      <description>The Scott administration is ending the eighty million dollar initiative to merge five major state IT systems into a single platform called Workday. This effort, which began in 20-22, was put on hold in April because of staffing shortages and financial constraints. Secretary of Administration Sarah Clark and Agency of Digital Services Secretary Andrea DeLaBruere shared the decision in an email on Thursday. The project will no longer move forward.</description>
+      <guid isPermaLink="false">6e55ca34-902d-41b1-bbbc-7bc4a9f91241-1797549155046</guid>
+      <pubDate>Thu, 17 Dec 2026 23:12:35 GMT</pubDate>
     </item>
     <item>
-      <description>A Rutland woman charged in a 20-24 shooting is seeking to expunge a prior felony conviction, citing human trafficking. The court paused the hearing due to evidence certification issues and will resume in February. She remains held without bail on multiple felony charges.</description>
-      <guid isPermaLink="false">33466a40-68f9-4539-a45e-9771c80de4f2-1797541692479</guid>
-      <pubDate>Thu, 17 Dec 2026 21:07:12 GMT</pubDate>
+      <description>Governor Phil Scott addressed a recent mistake in education funding calculations that could have caused some school districts to receive too much money and some taxpayers to pay too much. The error involves pupil weights for disadvantaged students and was uncovered during a review of projected student counts. Scott called on lawmakers to hold off on legislative changes or reimbursements until the full impact is understood. He stressed the importance of adopting a foundation formula to correct the funding system.</description>
+      <guid isPermaLink="false">62f7048a-ab9c-415f-ac5c-66a83698d62d-1797549155046</guid>
+      <pubDate>Thu, 17 Dec 2026 23:11:35 GMT</pubDate>
     </item>
     <item>
-      <description>Middlebury approved new financing for the Stonecrop Meadows housing development. The funds will support infrastructure for seventy-four new homes. The project includes affordable housing and public amenities.</description>
-      <guid isPermaLink="false">585fb2e6-6bfb-48e8-a899-1f1431e5ea70-1797541692479</guid>
-      <pubDate>Thu, 17 Dec 2026 21:06:12 GMT</pubDate>
+      <description>The Vermont Economic Progress Council has approved financing for the Stonecrop Meadows housing development in Middlebury. This funding will cover infrastructure like roads and utilities for seventy-four new homes. The project focuses on affordable housing to help keep costs down despite rising construction expenses. Officials say the development will also include public amenities for residents.</description>
+      <guid isPermaLink="false">585fb2e6-6bfb-48e8-a899-1f1431e5ea70-1797549155046</guid>
+      <pubDate>Thu, 17 Dec 2026 23:10:35 GMT</pubDate>
     </item>
     <item>
-      <description>A West Rutland man was seriously injured in a motorcycle crash on Tuesday afternoon. Vermont State Police reported the incident happened in Clarendon. No additional information has been released.</description>
-      <guid isPermaLink="false">ba228be1-23e2-4e34-8d41-1aea45937f84-1797541692479</guid>
-      <pubDate>Thu, 17 Dec 2026 21:05:12 GMT</pubDate>
+      <description>Attorney General Charity Clark revealed today that AT&amp;T will pay over four hundred thousand dollars to settle data breach claims. The breaches, which happened from 20-19 through 20-24, exposed millions of customers Social Security numbers and call logs. This settlement is part of a larger fifty-nine million dollar multistate agreement. AT&amp;T is required to enhance its data security measures, including incident response, encryption, and vendor management.</description>
+      <guid isPermaLink="false">32fb4d9f-d5ff-42c3-9434-98b666f5eb87-1797549155046</guid>
+      <pubDate>Thu, 17 Dec 2026 23:09:35 GMT</pubDate>
     </item>
   </channel>
 </rss>
